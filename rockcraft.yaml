@@ -28,7 +28,8 @@ parts:
     stage-packages:
       - apt_apt-get
       - base-files_base
-      - base-files_chisel
+      # TODO: Uncomment once https://github.com/canonical/chisel/issues/305 is fixed
+      # - base-files_chisel
       - base-files_release-info
       - base-passwd_data
       - bash_bins
